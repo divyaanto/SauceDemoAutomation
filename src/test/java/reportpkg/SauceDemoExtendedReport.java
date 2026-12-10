@@ -1,7 +1,7 @@
 package reportpkg;
 
 import java.io.IOException;
-
+import java.time.Duration;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -49,37 +49,89 @@ public class SauceDemoExtendedReport {
         extent.setSystemInfo("browser name", "chrome");
 
         driver = new ChromeDriver();
+        driver.get(baseUrl);
     }
 
     @BeforeMethod
     public void befmtd() {
-        driver.get(baseUrl);
+        
+        test=extent.createTest("saucedemo Complete Test");
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
+        driver.manage().window().maximize();
     }
-    
-    @Test(dataProvider = "loginData",dataProviderClass = LoginTestDP.class)
-	 public void chechoutcomplete(String username,String password) throws InterruptedException {
-    	test=extent.createTest("SauceDemo Checkout Complete Test");
-		  Login sd = new Login(driver);
-		sd.setValues(username,password);
-	       //sd.setValues("standard_user", "secret_sauce");
-	        sd.SignIn();
-	       
-	        HomePage sdd =new HomePage(driver);
-	        sdd.homepage();
-	        sdd.TextVerification();
-	        sdd.ProductSelection();
-	        sdd.addProductToCart();
-      Addtocart sd1 = new Addtocart(driver);
-   
-      sd1.opencart();
-      sd1.cartTextVerification();
-      sd1.clickCheckout();
-      Checkout sd2 =new Checkout(driver);
-      sd2.TextVerification();
-       sd2.checkoutValues("Divya", "Anto", "686575");
-       sd2.contin();
-       sd2.finalpr();
+    @Test(priority = 1, dataProvider = "loginData", dataProviderClass = LoginTestDP.class)
+    public void login(String username, String password) throws InterruptedException {
+        Login sd = new Login(driver);
+        sd.setValues(username, password);
+        sd.SignIn();
     }
+
+    @Test(priority = 2)
+    public void openHomePage() {
+        HomePage sdd = new HomePage(driver);
+        sdd.homepage();
+    }
+
+    @Test(priority = 3)
+    public void verifyHomePageText() throws InterruptedException {
+        HomePage sdd = new HomePage(driver);
+        sdd.TextVerification();;
+    }
+
+    @Test(priority = 4)
+    public void selectProduct() {
+        HomePage sdd = new HomePage(driver);
+        sdd.ProductSelection();
+    }
+
+    @Test(priority = 5)
+    public void addProductToCart() {
+        HomePage sdd = new HomePage(driver);
+        sdd.addProductToCart();
+    }
+
+    @Test(priority = 6)
+    public void openCart() {
+        Addtocart sd1 = new Addtocart(driver);
+        sd1.opencart();
+    }
+
+    @Test(priority = 7)
+    public void verifyCartText() throws InterruptedException {
+        Addtocart sd1 = new Addtocart(driver);
+        sd1.cartTextVerification();
+    }
+
+    @Test(priority = 8)
+    public void clickCheckout() {
+        Addtocart sd1 = new Addtocart(driver);
+        sd1.clickCheckout();
+    }
+
+    @Test(priority = 9)
+    public void verifyCheckoutText() throws InterruptedException {
+        Checkout sd2 = new Checkout(driver);
+        sd2.TextVerification();
+    }
+
+    @Test(priority = 10)
+    public void enterCheckoutValues() {
+        Checkout sd2 = new Checkout(driver);
+        sd2.checkoutValues("Divya", "Anto", "686575");
+    }
+
+    @Test(priority = 11)
+    public void continueCheckout() {
+        Checkout sd2 = new Checkout(driver);
+        sd2.contin();
+    }
+
+    @Test(priority = 12)
+    public void finishCheckout() {
+        Checkout sd2 = new Checkout(driver);
+        sd2.finalpr();
+    }
+  
 
     @AfterTest
     public void tearDown() {

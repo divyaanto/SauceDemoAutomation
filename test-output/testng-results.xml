@@ -1,17 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-27T16:06:45 IST" name="Default suite" finished-at="2026-11-27T16:06:54 IST" duration-ms="8565">
+  <suite started-at="2026-12-10T11:46:41 IST" name="Default suite" finished-at="2026-12-10T11:46:56 IST" duration-ms="14444">
     <groups>
     </groups>
-    <test started-at="2026-11-27T16:06:45 IST" name="Default test" finished-at="2026-11-27T16:06:54 IST" duration-ms="8565">
-      <class name="testpkg.AddtocartTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.AddtocartTest@7c729a55]" started-at="2026-11-27T16:06:45 IST" name="setUp" finished-at="2026-11-27T16:06:50 IST" duration-ms="5079" status="PASS">
+    <test started-at="2026-12-10T11:46:41 IST" name="Default test" finished-at="2026-12-10T11:46:56 IST" duration-ms="14444">
+      <class name="reportpkg.SauceDemoExtendedReport">
+        <test-method is-config="true" signature="extentReport()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:41 IST" name="extentReport" finished-at="2026-12-10T11:46:51 IST" duration-ms="9195" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="chechoutcomplete(java.lang.String,java.lang.String)[pri:0, instance:testpkg.AddtocartTest@7c729a55]" started-at="2026-11-27T16:06:52 IST" name="chechoutcomplete" data-provider="loginData" finished-at="2026-11-27T16:06:54 IST" duration-ms="1541" status="PASS">
+        </test-method> <!-- extentReport -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:53 IST" name="befmtd" finished-at="2026-12-10T11:46:53 IST" duration-ms="68" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:53 IST" name="login" data-provider="loginData" finished-at="2026-12-10T11:46:53 IST" duration-ms="701" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -26,8 +30,232 @@
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- chechoutcomplete -->
-      </class> <!-- testpkg.AddtocartTest -->
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:53 IST" name="browserClose" finished-at="2026-12-10T11:46:53 IST" duration-ms="18" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=login status=SUCCESS method=SauceDemoExtendedReport.login(java.lang.String,java.lang.String)[pri:1, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:53 IST" name="befmtd" finished-at="2026-12-10T11:46:53 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="openHomePage()[pri:2, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:53 IST" name="openHomePage" finished-at="2026-12-10T11:46:54 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openHomePage -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="browserClose" finished-at="2026-12-10T11:46:54 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openHomePage status=SUCCESS method=SauceDemoExtendedReport.openHomePage()[pri:2, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="befmtd" finished-at="2026-12-10T11:46:54 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="verifyHomePageText()[pri:3, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="verifyHomePageText" finished-at="2026-12-10T11:46:54 IST" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageText -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="browserClose" finished-at="2026-12-10T11:46:54 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyHomePageText status=SUCCESS method=SauceDemoExtendedReport.verifyHomePageText()[pri:3, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="befmtd" finished-at="2026-12-10T11:46:54 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="selectProduct()[pri:4, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="selectProduct" finished-at="2026-12-10T11:46:54 IST" duration-ms="224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectProduct -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="browserClose" finished-at="2026-12-10T11:46:54 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=selectProduct status=SUCCESS method=SauceDemoExtendedReport.selectProduct()[pri:4, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="befmtd" finished-at="2026-12-10T11:46:54 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="addProductToCart()[pri:5, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="addProductToCart" finished-at="2026-12-10T11:46:54 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCart -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="browserClose" finished-at="2026-12-10T11:46:54 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addProductToCart status=SUCCESS method=SauceDemoExtendedReport.addProductToCart()[pri:5, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="befmtd" finished-at="2026-12-10T11:46:54 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="openCart()[pri:6, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="openCart" finished-at="2026-12-10T11:46:54 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCart -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="browserClose" finished-at="2026-12-10T11:46:54 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openCart status=SUCCESS method=SauceDemoExtendedReport.openCart()[pri:6, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:54 IST" name="befmtd" finished-at="2026-12-10T11:46:55 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="verifyCartText()[pri:7, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="verifyCartText" finished-at="2026-12-10T11:46:55 IST" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartText -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="browserClose" finished-at="2026-12-10T11:46:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyCartText status=SUCCESS method=SauceDemoExtendedReport.verifyCartText()[pri:7, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="befmtd" finished-at="2026-12-10T11:46:55 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="clickCheckout()[pri:8, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="clickCheckout" finished-at="2026-12-10T11:46:55 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCheckout -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="browserClose" finished-at="2026-12-10T11:46:55 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickCheckout status=SUCCESS method=SauceDemoExtendedReport.clickCheckout()[pri:8, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="befmtd" finished-at="2026-12-10T11:46:55 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="verifyCheckoutText()[pri:9, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="verifyCheckoutText" finished-at="2026-12-10T11:46:55 IST" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutText -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="browserClose" finished-at="2026-12-10T11:46:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyCheckoutText status=SUCCESS method=SauceDemoExtendedReport.verifyCheckoutText()[pri:9, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="befmtd" finished-at="2026-12-10T11:46:55 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="enterCheckoutValues()[pri:10, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="enterCheckoutValues" finished-at="2026-12-10T11:46:55 IST" duration-ms="389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterCheckoutValues -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="browserClose" finished-at="2026-12-10T11:46:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=enterCheckoutValues status=SUCCESS method=SauceDemoExtendedReport.enterCheckoutValues()[pri:10, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="befmtd" finished-at="2026-12-10T11:46:55 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="continueCheckout()[pri:11, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="continueCheckout" finished-at="2026-12-10T11:46:55 IST" duration-ms="92" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continueCheckout -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="browserClose" finished-at="2026-12-10T11:46:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=continueCheckout status=SUCCESS method=SauceDemoExtendedReport.continueCheckout()[pri:11, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="befmtd()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="befmtd" finished-at="2026-12-10T11:46:55 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befmtd -->
+        <test-method signature="finishCheckout()[pri:12, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="finishCheckout" finished-at="2026-12-10T11:46:55 IST" duration-ms="66" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finishCheckout -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="browserClose" finished-at="2026-12-10T11:46:55 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=finishCheckout status=SUCCESS method=SauceDemoExtendedReport.finishCheckout()[pri:12, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:reportpkg.SauceDemoExtendedReport@4fb0f2b9]" started-at="2026-12-10T11:46:55 IST" name="tearDown" finished-at="2026-12-10T11:46:56 IST" duration-ms="507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- reportpkg.SauceDemoExtendedReport -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
